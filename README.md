@@ -1,2 +1,2 @@
-# first-trial-repository
+# project Title
 This is my first trial repo.
